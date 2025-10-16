@@ -1,0 +1,38 @@
+/* Common styles */
+.app {
+  padding: 50px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+/* Light Theme */
+.light {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* Dark Theme */
+.dark {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+/* Button */
+.toggle-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}
+
+.light .toggle-btn {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.dark .toggle-btn {
+  background-color: #ffffff;
+  color: #000000;
+}

@@ -1,0 +1,108 @@
+/* Container for the entire page */
+.home-container {
+  display: grid;
+  grid-template-columns: 1fr; /* single column for search + content */
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Search bar container (if needed) */
+.search-bar {
+  width: 100%;
+}
+
+/* Grid for movie cards */
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+/* Message when no movies are found */
+.text-center {
+  text-align: center;
+}
+
+.text-red-500 {
+  color: #f56565; /* Tailwind red-500 */
+}
+
+.mt-4 {
+  margin-top: 1rem;
+}
+
+.mt-6 {
+  margin-top: 1.5rem;
+}
+
+/* Pagination container */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.pagination button {
+  padding: 8px 16px;
+  background-color: #374151; /* Tailwind gray-700 */
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.pagination button:hover:not(:disabled) {
+  background-color: #4b5563; /* Tailwind gray-600 */
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Spinner / Loader */
+.spinner-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px; /* adjust if needed */
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 6px solid #e0e0e0;
+  border-top: 6px solid #3b82f6; /* Tailwind blue-500 */
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+/* Spin animation */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+/* Filter container */
+.filter-container {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 1rem; /* spacing below filter */
+}
+
+.filter-container input {
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1px solid #d1d5db; /* Tailwind gray-300 */
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  width: 200px;
+}
+
+.filter-container input:focus {
+  border-color: #3b82f6; /* Tailwind blue-500 */
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.3); /* subtle focus glow */
+}
