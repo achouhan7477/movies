@@ -31,10 +31,10 @@ export default function useFetchMovies() {
         );
         setMovie(res?.data?.results);
         setTotalPages(res?.data?.total_pages);
-        console.log(setMovie);
-        console.log(setTotalPages);
-        console.log(res?.data);
-        console.log(res);
+        // console.log(setMovie);
+        // console.log(setTotalPages);
+        // console.log(res?.data);
+        // console.log(res);
       } catch (err) {
         console.log(err);
         setError("Error in getting movies");
@@ -54,7 +54,7 @@ export default function useFetchMovies() {
     const debouncing = setTimeout(() => {
       if (!query) return;
 
-      console.log("Search APP CALL");
+      // console.log("Search APP CALL");
 
       async function getSearch(pageNumber = 1) {
         setLoading(true);
@@ -68,9 +68,9 @@ export default function useFetchMovies() {
           setTotalPages(res?.data?.total_pages);
         } catch (err) {
           if (axios.isCancel(err)) {
-            console.log("Request canceled", err.message);
+            // console.log("Request canceled", err.message);
           } else {
-            console.log(err);
+            // console.log(err);
             setError("Issue in searching");
           }
         } finally {
@@ -82,7 +82,7 @@ export default function useFetchMovies() {
     }, 500);
 
     return () => {
-      console.log("debouncing", debouncing);
+      // console.log("debouncing", debouncing);
       clearTimeout(debouncing);
       source.cancel("Component unmounted, search request canceled");
     };
